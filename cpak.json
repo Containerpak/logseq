@@ -4,7 +4,7 @@
   "name": "Logseq",
   "description": "Connect notes and knowledge in an outliner.",
   "version": "2.0.1",
-  "image": "ghcr.io/containerpak/logseq@sha256:bc5e48b123d95f89cb884dd772fff4633e8001ae656a3e5c1be84af6a87c632c",
+  "image": "ghcr.io/containerpak/logseq@sha256:b5536f3cd1218f89075a65f127e44b3e42c134d2d9fc3ca1bb2729b105486d83",
   "binaries": [
     "/usr/bin/logseq"
   ],
